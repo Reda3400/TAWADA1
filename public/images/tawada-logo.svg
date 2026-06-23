@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0085CC"/>
+      <stop offset="100%" stop-color="#F4B942"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,2)">
+    <circle cx="22" cy="23" r="20" stroke="url(#brandGrad)" stroke-width="3" fill="none"/>
+    <circle cx="22" cy="23" r="8" fill="url(#brandGrad)" opacity="0.15"/>
+    <circle cx="22" cy="23" r="3" fill="url(#brandGrad)"/>
+    <line x1="22" y1="3" x2="22" y2="9" stroke="#0085CC" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="22" y1="37" x2="22" y2="43" stroke="#0085CC" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="2" y1="23" x2="8" y2="23" stroke="#0085CC" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="36" y1="23" x2="42" y2="23" stroke="#0085CC" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="7.5" y1="8.5" x2="11.5" y2="12.5" stroke="#F4B942" stroke-width="2" stroke-linecap="round"/>
+    <line x1="32.5" y1="33.5" x2="36.5" y2="37.5" stroke="#F4B942" stroke-width="2" stroke-linecap="round"/>
+    <line x1="36.5" y1="8.5" x2="32.5" y2="12.5" stroke="#F4B942" stroke-width="2" stroke-linecap="round"/>
+    <line x1="11.5" y1="33.5" x2="7.5" y2="37.5" stroke="#F4B942" stroke-width="2" stroke-linecap="round"/>
+    <text x="52" y="30" font-family="'Instrument Sans','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="28" letter-spacing="-1" fill="#0F172A">TAWADA</text>
+    <text x="52" y="42" font-family="'Instrument Sans','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="9" letter-spacing="3" fill="#0085CC">TRAVEL INTELLIGENCE</text>
+  </g>
+</svg>
